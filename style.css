@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:#35393d;color:#f3f1f4;font:500 17px/1.55 Inter,"Segoe UI",system-ui,sans-serif}
+main{width:100%;max-width:720px;margin:0 auto;padding:clamp(48px,11vh,110px) 24px 56px;flex:1}
+h1{margin:0 0 6px;font-size:34px;line-height:1.1;font-weight:600}
+p{margin:0}
+.where{color:#cfcbd3}
+.who{margin-top:28px}
+.who p+p{margin-top:8px}
+.who b{font-weight:600;color:#d3ff80}
+a{color:#fbff00;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:#fff}
+:focus-visible{outline:2px solid #fbff00;outline-offset:4px;border-radius:2px}
+.recent{margin-top:52px}
+.projects{list-style:none;margin:0 0 52px;padding:0}
+.projects li{margin:0 0 26px}
+.projects a{font-size:22px;font-weight:600;line-height:1.3}
+.projects p,.lately{color:#cfcbd3}
+details{margin-top:4px;font-size:15px;line-height:1.5}
+summary{width:max-content;color:#fbff00;cursor:pointer}
+summary:hover{color:#fff}
+details p{margin-top:6px}
+.lately{font-size:15px;line-height:1.45}
+h2{margin:0 0 14px;color:#d3ff80;font-size:17px;font-weight:600}
+.lately ul{list-style:none;margin:0;padding:0;columns:2;column-gap:32px}
+.lately li{padding:0 0 10px;break-inside:avoid}
+.lately a{color:inherit}
+.lately a:hover{color:#fbff00}
+.reach{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:24px}
+.marks{margin-top:12px}
+svg{display:block;width:100%;height:clamp(70px,13vh,130px)}
+@media(max-width:560px){.lately ul{columns:1}}
